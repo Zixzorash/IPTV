@@ -1,5 +1,12 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-type="movies" tvg-name="ADN-214 [ซับไทย]" tvg-logo="https://pics.dmm.co.jp/digital/video/adn00214/adn00214jp-9.jpg" group-title="Jessica-Kizaki" tvg-player="videojs",ADN-214 [ซับไทย]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXT-X-STREAM-INF:CLOSED-CAPTIONS=YES
+#EXT-X-MEDIA:TYPE=SUBTITLES,NAME="Thai",LANGUAGE="th",AUTOSELECT=YES,DEFAULT=YES, URI="https://raw.githubusercontent.com/Zixzorash/IPTV/refs/heads/AV-JAPANESE/subtitle/ADN-214.vtt"
+https://fc2stream.tv/stream/TGKCms1kUWJ4sq35hBxgEQ/kjhhiuahiuhgihdf/1796940899/17664004/master.m3u8
+https://7senver2.jb-aiwei.cc/contents/videos/11000/11509/index.m3u8
+
 #EXTINF:-1 tvg-type="movies" tvg-name="SNOS-350 [ซับไทย]" tvg-logo="https://avno1tw.com/wp-content/uploads/2026/08/snos00350jp-1.jpg" group-title="Noa-Araki" tvg-player="videojs",SNOS-350 [ซับไทย]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXT-X-STREAM-INF:CLOSED-CAPTIONS=YES
